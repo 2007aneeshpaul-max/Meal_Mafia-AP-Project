@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meal Mafia - Order food together with friends. Budget-friendly group ordering for students.">
+    <title>Meal Mafia - Order Together</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated background layer -->
+    <div class="bg-animated"></div>
+
+    <!-- Floating food emojis for visual flair -->
+    <div class="floating-foods">
+        <span style="top:10%; left:8%; animation-delay:0s;">🍕</span>
+        <span style="top:20%; left:85%; animation-delay:1s;">🍔</span>
+        <span style="top:60%; left:5%; animation-delay:2s;">🌮</span>
+        <span style="top:75%; left:90%; animation-delay:0.5s;">🍜</span>
+        <span style="top:40%; left:92%; animation-delay:1.5s;">🍗</span>
+        <span style="top:85%; left:15%; animation-delay:3s;">☕</span>
+        <span style="top:15%; left:45%; animation-delay:2.5s;">🧁</span>
+        <span style="top:50%; left:10%; animation-delay:1.8s;">🍟</span>
+    </div>
+
+    <!-- ========== LANDING PAGE CONTENT ========== -->
+    <div class="landing-container">
+
+        <!-- Brand Title -->
+        <h1 class="brand-title">Meal Mafia</h1>
+        <p class="brand-tagline">Order Together &bull; Eat Together</p>
+
+        <!-- Login Card -->
+        <div class="glass-card">
+            <h2>Welcome, <span>Foodie!</span></h2>
+
+            <form action="home.php" method="POST" onsubmit="return validateLogin(this);" id="loginForm">
+
+                <!-- Name Input -->
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" name="name" id="name" class="form-input"
+                           placeholder="e.g. Rahul Sharma" autocomplete="name" required>
+                </div>
+
+                <!-- Phone Input -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" name="phone" id="phone" class="form-input"
+                           placeholder="e.g. 9876543210" maxlength="10" autocomplete="tel" required>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary btn-full btn-lg" id="enterBtn">
+                    🚀 Enter Meal Mafia
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========== MARQUEE SECTION ========== -->
+    <div class="marquee-section">
+        <marquee behavior="scroll" direction="left" scrollamount="4">
+            <img src="images/butter_chicken.jpg" alt="Butter Chicken">
+            <img src="images/biryani.jpg" alt="Biryani">
+            <img src="images/burger.jpg" alt="Burger">
+            <img src="images/pizza.jpg" alt="Pizza">
+            <img src="images/dosa.jpg" alt="Dosa">
+            <img src="images/coffee.jpg" alt="Coffee">
+            <img src="images/pasta.jpg" alt="Pasta">
+            <img src="images/fries.jpg" alt="Fries">
+            <img src="images/butter_chicken.jpg" alt="Butter Chicken">
+            <img src="images/biryani.jpg" alt="Biryani">
+        </marquee>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <p>&copy; 2026 <span>Meal Mafia</span> &mdash; Built with ❤️ for College Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
